@@ -1,5 +1,29 @@
 [
-  "Hades",
-  "Stardew Valley",
-  "Cyberpunk 2077"
+  {
+    "id": "aaa5d245-83a4-4af2-a8c1-16e3d3f50ba2",
+    "name": "Hades",
+    "appid": null,
+    "steamUrl": "",
+    "price": null,
+    "history": [],
+    "lastChecked": null
+  },
+  {
+    "id": "4d1a38b1-ccdb-40f2-928d-be7d7b667892",
+    "name": "Stardew Valley",
+    "appid": null,
+    "steamUrl": "",
+    "price": null,
+    "history": [],
+    "lastChecked": null
+  },
+  {
+    "id": "0136c143-df26-49d6-ba64-52f596e88e0a",
+    "name": "Cyberpunk 2077",
+    "appid": null,
+    "steamUrl": "",
+    "price": null,
+    "history": [],
+    "lastChecked": null
+  }
 ]
