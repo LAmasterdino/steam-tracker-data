@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Steam Price Tracker Feed</title>
+    <link>https://lamasterdino.github.io/steam-tracker/</link>
+    <description>Preisänderungen der getrackten Steam-Spiele</description>
+    <language>de-DE</language>
+    <lastBuildDate>Sat, 11 Jul 2026 17:26:36 GMT</lastBuildDate>
+    
+  </channel>
+</rss>
